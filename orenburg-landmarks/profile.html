@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="UTF-8"><title>Личный кабинет</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><div class="header-inner"><a href="index.html" class="logo">Оренбуржье</a></div></header>
+<main class="container" id="profile-page">
+  <div class="profile-layout">
+    <div class="profile-box" id="user-info">
+      <h3>Профиль</h3><p><strong>E-mail:</strong> user@mail.ru</p><p><strong>Имя:</strong> Иван</p><p><strong>Фамилия:</strong> Иванов</p>
+    </div>
+    <div class="profile-box" id="profile-settings">
+      <h3>Настройки</h3>
+      <button class="btn btn-outline" id="change-password-btn">Сменить пароль</button>
+      <div class="checkbox-row" style="margin-top:15px"><label for="theme-toggle">Тёмная тема (визуально)</label><input type="checkbox" id="theme-toggle"></div>
+    </div>
+    <div class="profile-box" id="my-landmarks" style="grid-column: 1/-1">
+      <h3>Мои места</h3>
+      <table class="admin-table">
+        <tr><th>Название</th><th>Статус</th><th>Действие</th></tr>
+        <tr><td>Озеро Развал</td><td><span class="status approved">Одобрена</span></td><td><button class="btn btn-outline">Ред.</button></td></tr>
+        <tr><td>Караван-Сарай</td><td><span class="status pending">На проверке</span></td><td><button class="btn btn-outline">Ред.</button></td></tr>
+      </table>
+    </div>
+    <div class="profile-box" id="add-landmark-form" style="grid-column: 1/-1">
+      <h3>Добавить место</h3>
+      <form>
+        <div class="form-group"><label for="landmark-title">Название</label><input type="text" id="landmark-title" required></div>
+        <div class="form-group"><label for="landmark-category">Категория</label><select id="landmark-category"><option>Природа</option><option>Музей</option></select></div>
+        <div class="form-group"><label for="landmark-district">Район</label><select id="landmark-district"><option>Оренбург</option><option>Орск</option></select></div>
+        <div class="form-group"><label for="landmark-description">Описание</label><textarea id="landmark-description"></textarea></div>
+        <div class="form-group"><label for="landmark-lat">Широта</label><input type="text" id="landmark-lat"></div>
+        <div class="form-group"><label for="landmark-lng">Долгота</label><input type="text" id="landmark-lng"></div>
+        <div class="form-group"><label for="landmark-images">Фото</label><input type="file" id="landmark-images" multiple></div>
+        <button type="submit" id="landmark-submit" class="btn btn-primary">Отправить</button>
+      </form>
+    </div>
+  </div>
+</main>
+</body></html>

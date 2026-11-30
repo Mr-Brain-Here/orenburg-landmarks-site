@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Открой Оренбуржье — Главная</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark">
+<header>
+  <div class="header-inner">
+    <a href="index.html" class="logo" id="logo">Оренбуржье</a>
+    <input type="checkbox" id="menu-toggle">
+    <label for="menu-toggle" class="burger"><span></span><span></span><span></span></label>
+    <nav id="main-nav"><ul>
+      <li><a href="#search-section" id="go-to-search">Поиск</a></li>
+      <li><a href="catalog.html" id="nav-catalog">Каталог</a></li>
+      <li><a href="login.html" id="nav-login">Войти</a></li>
+      <li><a href="register.html" id="nav-register">Регистрация</a></li>
+      <li><a href="profile.html" id="nav-profile">Личный кабинет</a></li>
+    </ul></nav>
+  </div>
+</header>
+
+<section id="search-section">
+  <div class="container">
+    <h1>Открой Оренбуржье</h1>
+    <div class="search-box">
+      <input type="text" id="search-input" placeholder="Памятники, Природа, Музеи...">
+      <button type="button" id="search-button" class="btn btn-primary">Найти</button>
+    </div>
+  </div>
+</section>
+
+<section id="advantages-section">
+  <div class="container">
+    <h2>Почему мы</h2>
+    <div class="advantages-grid">
+      <div class="advantage"><h3>Фотографии</h3><p>Удобная загрузка фото</p></div>
+      <div class="advantage"><h3>Координаты</h3><p>Точные метки на карте</p></div>
+      <div class="advantage"><h3>Описания</h3><p>От местных жителей</p></div>
+      <div class="advantage"><h3>Отзывы</h3><p>Актуальная информация</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="popular-section">
+  <div class="container">
+    <h2>Популярные места</h2>
+    <div class="cards-grid">
+      <article class="landmark-card">
+        <div class="card-img">Озеро Развал</div>
+        <div class="card-body">
+          <span class="card-category">Природа</span>
+          <h3>Соленое озеро</h3>
+          <p class="card-meta">Автор: Иван</p>
+          <p class="stars">★★★★★ (128)</p>
+          <p class="card-meta">51.23, 58.45 · Соль-Илецк</p>
+          <a href="landmark.html" class="btn btn-primary" style="margin-top:10px">Подробнее</a>
+        </div>
+      </article>
+      <article class="landmark-card">
+        <div class="card-img">Музей</div>
+        <div class="card-body">
+          <span class="card-category">Музей</span>
+          <h3>Краеведческий</h3>
+          <p class="card-meta">Автор: Мария</p>
+          <p class="stars">★★★★☆ (94)</p>
+          <p class="card-meta">51.76, 55.09 · Оренбург</p>
+          <a href="landmark.html" class="btn btn-primary" style="margin-top:10px">Подробнее</a>
+        </div>
+      </article>
+      <article class="landmark-card">
+        <div class="card-img">Караван-Сарай</div>
+        <div class="card-body">
+          <span class="card-category">Архитектура</span>
+          <h3>Караван-Сарай</h3>
+          <p class="card-meta">Автор: Петр</p>
+          <p class="stars">★★★★★ (210)</p>
+          <p class="card-meta">51.77, 55.10 · Оренбург</p>
+          <a href="landmark.html" class="btn btn-primary" style="margin-top:10px">Подробнее</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="slider-section">
+  <div class="container">
+    <h2>Красоты Оренбуржья</h2>
+    <div class="slider">
+      <input type="radio" name="slide" id="s1" checked><input type="radio" name="slide" id="s2">
+      <input type="radio" name="slide" id="s3"><input type="radio" name="slide" id="s4">
+      <div class="slides">
+        <div class="slide"><div class="slide-caption"><h3>Степи</h3><p>Бескрайние просторы</p></div></div>
+        <div class="slide"><div class="slide-caption"><h3>Река Урал</h3><p>Живописные берега</p></div></div>
+        <div class="slide"><div class="slide-caption"><h3>Горы</h3><p>Губерлинские скалы</p></div></div>
+        <div class="slide"><div class="slide-caption"><h3>Озера</h3><p>Целебные воды</p></div></div>
+      </div>
+      <div id="slider-indicators"><label for="s1"></label><label for="s2"></label><label for="s3"></label><label for="s4"></label></div>
+    </div>
+  </div>
+</section>
+
+<footer id="footer">
+  <div class="container">
+    <p>Тел: 8-800-765-43-21 · info@orenlandmarks.ru</p>
+    <nav>
+      <a href="index.html">Главная</a><a href="login.html">Вход</a><a href="register.html">Регистрация</a>
+      <a href="profile.html">Кабинет</a><a href="catalog.html">Каталог</a><a href="admin.html">Админ</a>
+      <a href="index_dark.html">Тёмная тема</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
